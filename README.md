@@ -16,6 +16,14 @@ Sou **Vinicius Nobrega Costa**, profissional de Analytics, Business Intelligence
 
 🔗 [LinkedIn](https://www.linkedin.com/in/viniciusncosta) · [Portfólio](https://portfolio-viniciuscosta.vercel.app/)
 
+Sou **Arthur Lanzoni Macedo**, Analista de Sistemas Jr na AACD, em São Paulo, e estou migrando para a área de dados. Trabalho com Oracle Database, SQL e PL/SQL em ambiente hospitalar corporativo, cuidando de qualidade e validação de dados, chamados e integrações via API. Também atuo em projetos de captação de recursos, como Teleton, Sorteio Solidário e CRM, com papel de Product Owner.
+
+Sou formado em Análise e Desenvolvimento de Sistemas pela Universidade São Judas Tadeu e estou cursando a pós-graduação em Data Analytics na FIAP. Este repositório reúne exercícios, estudos e projetos dessa jornada, aplicando conceitos estatísticos, técnicas de análise de dados e storytelling para explorar problemas e gerar insights.
+
+**Stack e interesses:** Oracle, SQL, PL/SQL, Python, Git/GitHub, REST APIs, Google Cloud e modelagem de dados.
+
+🔗 [LinkedIn](https://www.linkedin.com/in/arthurlanzoni/) · [GitHub](https://github.com/AIlanzoni)
+
 ---
 
 ## 📂 Projetos
