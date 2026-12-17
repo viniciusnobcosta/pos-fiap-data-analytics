@@ -29,7 +29,6 @@ Cada projeto possui uma pasta específica, contendo seus respectivos códigos, n
 
 | Integrante | RM |
 |---|---|
-| Arthur Lanzoni Macedo | 379016 |
 | Ariane Neres de Melo | 379466 |
 | Vinicius Nóbrega Costa | 379720 |
 
